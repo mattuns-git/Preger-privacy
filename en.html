@@ -22,7 +22,7 @@
 <main>
 <p class="lang"><a href="index.html">日本語</a></p>
 <h1>Preger Privacy Policy</h1>
-<p class="meta">Effective date: October 29, 2026</p>
+<p class="meta">Effective date: October 29, 2026 / Last updated: December 8, 2026</p>
 <p>Seiji Matsunoshita ("the Operator") sets out the following policy on the information handled by the household budget app "<a href="https://apps.apple.com/app/id6828469346">Preger</a>" ("the App").</p>
 <h2>1. Basic principles</h2>
 <ul>
@@ -36,6 +36,12 @@
 <li><strong>Book data</strong>: transactions (date, amount, payee, memo, tags, etc.), accounts and categories, budgets, recurring transactions, and the names you enter for people.</li>
 <li><strong>Photos attached to transactions</strong>: photos such as receipts. A photo may show a store name, items purchased, part of a card number, and so on.</li>
 <li><strong>Imported files</strong>: the original file (such as a CSV) when you import one. It is kept together with the import record.</li>
+<li><strong>Information learned from receipt scanning</strong>: when you save a transaction entered from a receipt, the App remembers the following pairs for use in later scans.
+  <ul>
+  <li>The store name, phone number and registration number on the receipt, with the payee you saved</li>
+  <li>The last four digits of the card number printed on the receipt, with the payment account you saved (not remembered for cash payments; you can turn this off in Settings)</li>
+  </ul>
+  Only these pairs, with their counts and dates, are remembered. The full recognized text is not saved.</li>
 <li><strong>Settings</strong>: display and input settings.</li>
 <li><strong>Identifiers used to tell devices apart</strong>: the following two. Neither contains your name or the name of your device.
 <ul>
@@ -43,14 +49,15 @@
 <li>A device identifier provided by Apple (the identifier for vendor). If you still hold a shared book after your plan has ended, it is used to choose the single device that keeps syncing.</li>
 </ul></li>
 <li><strong>Marker for who entered a transaction in a shared book</strong>: when a book is shared, transactions and other items carry a per-user iCloud number as "entered by". It is used to show the name of the person who entered an item on participants' screens.</li>
+<li><strong>Plan information in shared books</strong>: when a book is shared, each participant's plan type and expiry, and whether they can use receipt scanning, are written to that book. This is used to decide which features are available in the book.</li>
 <li><strong>Usage counts on the free plan</strong>: for example, the number of entries per month.</li>
 <li><strong>Purchase status</strong>: whether you have purchased a plan, as received from and verified with the App Store.</li>
 </ul>
 <h2>3. Where information is stored</h2>
 <ul>
 <li><strong>Your device</strong>: all of the information above is stored on your device. A cache used to display widgets is also created on your device. Photos and imported files are not included in device backups. If you do not use iCloud sync, photos and imported files are not carried over when you restore a device from a backup or switch to a new device.</li>
-<li><strong>Your own iCloud (if you use sync)</strong>: book data, photos, and imported files are stored in your own area of iCloud on Apple's servers and kept in step across devices signed in with the same Apple Account.</li>
-<li><strong>Your own iCloud (even if you do not use sync)</strong>: if you are signed in to iCloud, the usage counts on the free plan and the Apple device identifier above are placed in the small settings storage area of your own iCloud. This lets the counts and the rule for which device syncs carry over when you reinstall or use another device.</li>
+<li><strong>Your own iCloud (if you use sync)</strong>: book data, photos, imported files and the information learned from receipt scanning are stored in your own area of iCloud on Apple's servers and kept in step across devices signed in with the same Apple Account. The learned information is not passed to participants when you share a book.</li>
+<li><strong>Your own iCloud (even if you do not use sync)</strong>: if you are signed in to iCloud, the usage counts on the free plan, the Apple device identifier above and the on/off setting for remembering card numbers are placed in the small settings storage area of your own iCloud. This lets the counts and the rule for which device syncs carry over when you reinstall or use another device.</li>
 <li>iCloud data is managed by Apple and is subject to Apple's privacy policy.</li>
 </ul>
 <h2>4. Information sent outside your device</h2>
@@ -67,20 +74,22 @@
 <li>A participant's name is either the name set in that book or the name in Apple's sharing information, and is shown to the other participants as well.</li>
 <li>When you stop sharing, participants can no longer see that book.</li>
 </ul>
-<h2>6. Camera and photos</h2>
+<h2>6. Camera, photos and receipt scanning</h2>
 <ul>
 <li>The camera is used only when you photograph a receipt. Photos taken are not saved to the Photos app.</li>
-<li>When you choose from the Photos app, only the photos you choose are loaded. The App does not ask for permission to access your whole photo library.</li>
-<li>What is saved is a small black-and-white image with the edges cropped away. The original photo is not saved. Cropping is done on your device.</li>
+<li>When you choose from the Photos app or from Files, only what you choose is loaded. The App does not ask for permission to access your whole photo library.</li>
+<li>Receipt scanning is performed on your device. On supported devices, Apple's on-device AI may be used to double-check the amount and date. No images or text are sent off your device for recognition.</li>
+<li>What is saved with a transaction is a small black-and-white image with the edges cropped away. The original photo is not saved. Cropping is done on your device.</li>
 </ul>
 <h2>7. Exports and backups</h2>
 <p>When you export a CSV file or a backup file, it is saved to the location you choose (the Files app, another app you share to, and so on). How it is handled after that follows the rules of the service where you saved it.</p>
 <h2>8. Retention and deletion</h2>
 <ul>
 <li><strong>When you delete a transaction</strong>: it disappears from the screen, and any photo attached to it is deleted at that moment. The deleted transaction remains as "deleted" and can be permanently erased from within the App. Data that you permanently erase is also automatically removed, after a while, from the sync records on your device.</li>
+<li><strong>Information learned from receipt scanning</strong>: it remains even if you delete transactions. The pairs of card digits and payment accounts are erased when you permanently delete that account or book; the store name pairs remain even if you delete a book. You can erase either with the reset buttons for store names and for cards in the App's settings. If you use iCloud sync, it is erased from your other devices too. It is not included in backup files.</li>
 <li><strong>When you delete the App</strong>: the data on your device is erased. Data in iCloud remains.</li>
 <li><strong>When your plan ends</strong>: the data in iCloud is kept, not deleted. If you purchase the plan again, syncing resumes where it left off.</li>
-<li><strong>To delete data in iCloud</strong>: on your iPhone, go to Settings > your name > iCloud > Storage > Preger > Delete Data from iCloud. If you share a book, deleting it as the owner may also make it unavailable to participants.</li>
+<li><strong>To delete data in iCloud</strong>: on your iPhone or iPad, go to Settings > your name > iCloud > Storage > Preger > Delete Data from iCloud. If you share a book, deleting it as the owner may also make it unavailable to participants.</li>
 <li>The Operator does not hold your data, so the Operator cannot delete it or show you its contents.</li>
 </ul>
 <h2>9. Information that reaches the Operator from Apple</h2>
@@ -89,7 +98,7 @@
 <li>For App Store sales, the Operator receives aggregate figures from Apple, such as counts by country. The Operator does not receive purchasers' names or similar details.</li>
 </ul>
 <h2>10. Laws in your region</h2>
-<p>The App does not collect your information on the Operator's side. For that reason, the rights granted by the law of the region where you live (such as accessing, correcting, or deleting your information) can be exercised by yourself, within the App and your iPhone settings. The App does not track you, so it behaves the same whether or not it receives a "Do Not Track" signal.</p>
+<p>The App does not collect your information on the Operator's side. For that reason, the rights granted by the law of the region where you live (such as accessing, correcting, or deleting your information) can be exercised by yourself, within the App and your device settings. The App does not track you, so it behaves the same whether or not it receives a "Do Not Track" signal.</p>
 <h2>11. Children's use</h2>
 <p>The App can be used at any age. Because the App sends no information to the Operator, the Operator does not receive children's information.</p>
 <h2>12. Changes to this policy</h2>
